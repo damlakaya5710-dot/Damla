@@ -19,6 +19,7 @@
 | **B2** | 10.–14. ay | Nuovo Espresso 4 / Nuovo Progetto Italiano 3 (Drive'da yok, edinilmeli) | Haber ve dizi takip etme, tartışma, deneme yazma |
 
 **Ek kaynaklar:**
+
 - Ecco Grammatica Italiana (gramer başvuru)
 - Progetto Italiano 1 quaderno (A1–A2 ek alıştırma)
 - Excel tabloları (konu tabloları)
@@ -125,6 +126,24 @@
 | A0–A1 | %40 | %25 | %20 | %15 |
 | A2 | %30 | %20 | %30 | %20 |
 | B1–B2 | %20 | %15 | %35 | %30 |
+
+## 1. haftanın programı
+| Gün | Konu |
+|---|---|
+| Pazartesi | Alfabe ve C/G kuralları (Ders 1) |
+| Salı | SC, GN, GLI, Z, H ve çift ünsüzler |
+| Çarşamba | Selamlaşma ve kendini tanıtma (Frasario) |
+| Perşembe | Özne zamirleri ve ESSERE fiili |
+| Cuma | AVERE fiili ve Lezione 2 Esercizi A0 |
+| Cumartesi | Tekrar ve mini sınav |
+| Pazar | İtalyanca şarkılarla telaffuz dinleme |
+
+## Verimli çalışma kuralları
+1. Telefonu başka odaya koy.
+2. Her şeyi sesli söyle. Telaffuz en baştan oturmalı.
+3. Bir defter tut: sol sayfaya kural, sağ sayfaya kendi örnek cümlelerin.
+4. Anki'yi atlama. Her gün 15–20 yeni kelime ekle.
+5. Mükemmel olmaya çalışma, her gün çalış.
 
 ## Seviye kontrolü
 Her seviyenin sonunda bir deneme sınavı çözülür. B2'de istersen resmî sınava girebilirsin: **CILS B2**, **CELI 3** veya **PLIDA B2**.
